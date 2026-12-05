@@ -5,7 +5,7 @@
 -- Target DBMS: MySQL 8.0+ / MariaDB (XAMPP)
 -- ============================================================================
 
-CREATE DATABASE IF NOT EXISTS onscent_db
+CREATE DATABASE IF NOT EXISTS onscent_db;
 
 USE onscent_db;
 
