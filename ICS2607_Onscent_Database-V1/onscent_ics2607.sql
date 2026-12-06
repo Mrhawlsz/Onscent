@@ -102,6 +102,9 @@ CREATE TABLE ShoppingCart (
     REFERENCES Users(userID) ON UPDATE CASCADE ON DELETE CASCADE
 );
 
+INSERT INTO ShoppingCart (userID) VALUES (1), (2);
+
+
 CREATE TABLE CartItems (
   cartItemID INT AUTO_INCREMENT PRIMARY KEY,
   cartID     INT NOT NULL,
@@ -113,6 +116,8 @@ CREATE TABLE CartItems (
     REFERENCES Products(productID) ON UPDATE CASCADE ON DELETE CASCADE,
   CONSTRAINT chk_cart_qty CHECK (cart_qty > 0)
 );
+
+INSERT INTO CartItems (cartID, productID, cart_qty) VALUES (1, 3, 5), (2, 1, 3);
 
 -- 7. Orders, OrderLine, Payments (Empty)
 CREATE TABLE Orders (
