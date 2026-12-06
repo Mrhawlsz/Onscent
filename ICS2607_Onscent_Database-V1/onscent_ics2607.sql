@@ -133,6 +133,10 @@ CREATE TABLE Orders (
     REFERENCES Address(addressID) ON UPDATE CASCADE ON DELETE RESTRICT
 );
 
+INSERT INTO Orders (orderID, userID, AddressID, total_amount, status) VALUES
+  (1, 2, 1, 600.00, 'To Ship'),
+  (2, 2, 1, 400.00, 'Completed');
+
 CREATE TABLE OrderLine (
   orderID    INT           NOT NULL,
   productID  INT           NOT NULL,
@@ -145,6 +149,11 @@ CREATE TABLE OrderLine (
     REFERENCES Products(productID) ON UPDATE CASCADE ON DELETE RESTRICT,
   CONSTRAINT chk_ol_qty CHECK (qty > 0)
 );
+
+INSERT INTO OrderLine (orderID, productID, qty, unit_price) VALUES
+  (1, 1,  2, 200.00), 
+  (2, 5,  1, 200.00),
+  (2, 4, 1, 200.00);
 
 CREATE TABLE Payments (
   paymentID        INT AUTO_INCREMENT PRIMARY KEY,
