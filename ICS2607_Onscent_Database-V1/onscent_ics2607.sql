@@ -91,8 +91,8 @@ CREATE TABLE Ratings (
 );
 
 INSERT INTO Ratings (productID, userID, rating, rating_date, comment) VALUES
-  (1, 1, 4, '2025-12-7', 'Maganda ang produkto na ito!'), 
-  (2, 2, 3, '2025-11-8', 'Mabilis ang shipping ng product!'); 
+  (1, 1, 4, '2025-12-07', 'Maganda ang produkto na ito!'), 
+  (2, 2, 3, '2025-11-08', 'Mabilis ang shipping ng product!'); 
 
 -- 6. ShoppingCart & CartItems (Empty)
 CREATE TABLE ShoppingCart (
@@ -134,8 +134,8 @@ CREATE TABLE Orders (
 );
 
 INSERT INTO Orders (orderID, userID, AddressID, total_amount, status) VALUES
-  (1, 2, 1, 600.00, 'To Ship'),
-  (2, 2, 1, 400.00, 'Completed');
+  (1, 1, 1, 400.00, 'To Ship'),
+  (2, 2, 2, 400.00, 'To Receive');
 
 CREATE TABLE OrderLine (
   orderID    INT           NOT NULL,
@@ -166,3 +166,7 @@ CREATE TABLE Payments (
   CONSTRAINT fk_payment_order FOREIGN KEY (orderID)
     REFERENCES Orders(orderID) ON UPDATE CASCADE ON DELETE CASCADE
 );
+
+INSERT INTO Payments (orderID, amount, payment_date, proof_of_payment) VALUES
+(1, 400, '2026-12-07', 'proofOfPayment.png'), 
+(2, 400, '2026-11-05', 'sample_payment.png'); 
