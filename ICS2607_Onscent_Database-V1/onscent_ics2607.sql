@@ -38,7 +38,7 @@ INSERT INTO Products (productID, categoryID, name, description, scent_type, imag
   (2,  2, 'SHELBY',    'Bright fruity and citrus top notes anchored by smoky leather.', 'fruity, sweet', 'images/shelby.jpg', TRUE, 200.00, 18, '50 ml'),
   (3,  2, 'CELINO',    'Vibrant fresh spice, zesty citrus, aromatic lavender.', 'fresh spicy', 'images/celino.jpg', FALSE, 200.00, 22, '50 ml'),
   (4,  1, 'LINAEA',    'Luminous florals and juicy fruits.', 'floral', 'images/Linaia.jpg', TRUE, 200.00, 30, '50 ml'),
-  (5,  1, 'STELLINE',  'Sweet orchard fruits and delicate petals.', 'fruity, floral, , 'images/stelline.jpg', FALSE, 200.00, 20, '50 ml');
+  (5,  1, 'STELLINE',  'Sweet orchard fruits and delicate petals.', 'fruity, floral',  'images/stelline.jpg', FALSE, 200.00, 20, '50 ml');
 
 -- 3. Users (Admin only — clean state)
 CREATE TABLE Users (
