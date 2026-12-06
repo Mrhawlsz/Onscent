@@ -72,8 +72,8 @@ CREATE TABLE Address (
 );
 
 INSERT INTO Address (addressID, userID, shipping_address, province, city, zip_code, phone_num) VALUES
-  (1, 1, 'Blk 1 Lt 2 Test St.', 'Manila', 'Manila', 1008, 09123456789), 
-  (2, 2, 'Blk 6 Lt 7 Sample St.', 'Sampaloc', 'Cavite', 4102, 09123477789);
+  (1, 1, 'Blk 1 Lt 2 Test St.', 'Manila', 'Manila', '1008', '09123456789'), 
+  (2, 2, 'Blk 6 Lt 7 Sample St.', 'Sampaloc', 'Cavite', '4102', '09123477789');
 
 -- 5. Ratings (Empty)
 CREATE TABLE Ratings (
